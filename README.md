@@ -10,5 +10,4 @@ callback origin in `PUBLIC_BASE_URL`. Health is available at
 `/api/zarinpal/v1/health`; readiness returns unavailable until the merchant is
 configured.
 
-Run the adapter tests with `PYTHONPATH=. uv run --with-requirements
-requirements-dev.txt pytest -q`.
+Run the adapter tests with `uv run --extra dev pytest -q`.
